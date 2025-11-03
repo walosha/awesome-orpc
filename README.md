@@ -122,7 +122,7 @@ Official interactive playgrounds (available on StackBlitz or local setup):
 - [Vue + Bun Monorepo](https://orpc.unnoq.com/docs/playgrounds) - Community-contributed Vue example
 
 ## Starter Templates & Boilerplates
-
+- [orpc hono drissle orm,scalar,postgres turborepo](https://github.com/walosha/orpc-starter-boilerplate) -Production-ready project
 - [supastarter Next.js + oRPC](https://supastarter.dev/nextjs-orpc-boilerplate) - Production-ready SaaS boilerplate with auth, billing, and more
 - [O3 Stack](https://github.com/topics/orpc) - Fast CLI for creating bleeding-edge Next.js apps with oRPC
 - [Full-Stack TypeScript Chat](https://github.com/topics/orpc) - Modern chat application showcase
